@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Roster Scheduler",
+  "description": "An intelligent employee shift scheduling and roster management application. It allows for manual shift assignments, bulk updates, and AI-powered roster generation using Gemini to automatically create schedules based on custom constraints.",
+  "requestFramePermissions": []
+}
